@@ -6,4 +6,196 @@ html {
 }
 body {
   font-size: 1.6rem;
+  /* font-family: "Sen", sans-serif; */
+  font-family: "Poppins", sans-serif;
+  color: var(--font-color);
+  line-height: 1.75;
+  overflow: auto;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+:root {
+  --header-color: #ffe9ae;
+  --font-color: rgb(0, 0, 0);
+  --font-hdr: "Sen", sans-serif;
+  --font-color-2: #5f5b53ff;
+  --fs18: 1.8rem;
+  --bgc1: #ffb900ff;
+}
+header {
+  background-color: var(--header-color);
+  height: 90rem;
+  width: 144rem;
+}
+.tieudechu-fixed {
+  background-color: var(--header-color);
+  height: 10rem;
+  width: 144rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.tdc-logo {
+  font-size: 2.4rem;
+  font-family: var(--font-hdr);
+  font-weight: 700;
+  margin-top: 4.4rem;
+  margin-left: 13.5rem;
+  width: 84px;
+  height: 34px;
+}
+.tdc-dot {
+  color: rgb(255, 192, 18);
+}
+a {
+  text-decoration: none;
+  color: var(--font-color);
+}
+.tdc-nag {
+  display: flex;
+  position: absolute;
+  top: 47px;
+  left: 732px;
+}
+.nagv {
+  margin-right: 42px;
+}
+.nagv1 {
+  font-weight: 600;
+}
+.button1 {
+  background-color: #171100ff;
+  width: 14.4rem;
+  height: 5rem;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 3.5rem;
+  left: 120rem;
+}
+
+a .button1 {
+  color: white;
+  font-weight: 700;
+}
+.img1 {
+  margin-top: 151px;
+  margin-left: 135px;
+}
+.content {
+  display: flex;
+}
+.tds {
+  font-family: var(--font-hdr);
+  font-weight: 700;
+  line-height: 1.17;
+  letter-spacing: -1.16px;
+}
+.tds1 {
+  font-size: 5.8rem;
+  width: 48.9rem;
+  height: 20.4rem;
+  margin-left: 135px;
+  margin-top: 197px;
+}
+.ps {
+  font-size: var(--fs18);
+  width: 47rem;
+  height: 9rem;
+
+  color: var(--font-color-2);
+}
+.ps1 {
+  position: absolute;
+  left: calc(835px - 90px);
+  top: 429px;
+}
+.watch {
+  font-size: var(--fs18);
+  position: absolute;
+  top: 560px;
+  left: calc(835px - 90px);
+}
+.button2 {
+  width: 180px;
+  height: 60px;
+  background: var(--bgc1);
+  text-align: center;
+  padding: 2px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+}
+a .button2 {
+  color: white;
+}
+.fa-solid {
+  font-size: 1.2rem;
+  color: var(--bgc1);
+  background-color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  margin-right: 10px;
+  margin-left: 20px;
+}
+.wvid {
+  position: absolute;
+  top: 10px;
+  left: 100px;
+}
+.kho {
+  display: flex;
+  width: 400px;
+  justify-content: center;
+  align-items: center;
+}
+.osc {
+  width: 400px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  position: absolute;
+  top: 150px;
+}
+.tds2 {
+  font-size: 4.4rem;
+}
+.ps3 {
+  margin-left: 15px;
+}
+.ps.ps2 {
+  position: absolute;
+  top: 100px;
 }
