@@ -44,10 +44,49 @@ body {
   --fs18: 1.8rem;
   --bgc1: #ffb900ff;
 }
-header {
+/* TRANG 1: là chủ yếu */
+header,
+.main1,
+.main2,
+.main3,
+.main4 {
   background-color: var(--header-color);
   height: 90rem;
   width: 144rem;
+}
+.main1 {
+  background-color: aliceblue;
+  position: absolute;
+}
+.main2 {
+  background-color: #2e2100ff;
+  height: 380px;
+  position: absolute;
+  top: calc(90rem * 2);
+}
+.main3 {
+  background-color: aliceblue;
+  height: 125rem;
+  position: absolute;
+  top: calc((90rem * 2) + 380px);
+}
+.main4 {
+  height: 87.8rem;
+  position: absolute;
+  top: calc((90rem * 2) + 380px + 125rem);
+}
+.text-color:hover {
+  color: transparent;
+  background: radial-gradient(
+    circle at 50% 50%,
+    oklch(72.83% 0.1089 262.97) 0% 20%,
+    oklch(65.16% 0.1282 263.43) 20% 40%,
+    oklch(55.91% 0.1474 264.03) 40% 60%,
+    oklch(48.55% 0.1492 264.62) 60% 80%,
+    oklch(43.31% 0.1461 265.08) 80% 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
 }
 .tieudechu-fixed {
   background-color: var(--header-color);
@@ -58,7 +97,7 @@ header {
   left: 0;
 }
 .tdc-logo {
-  font-size: 2.4rem;
+  font-size: 4rem;
   font-family: var(--font-hdr);
   font-weight: 700;
   margin-top: 4.4rem;
@@ -82,9 +121,10 @@ a {
 .nagv {
   margin-right: 42px;
 }
-.nagv1 {
-  font-weight: 600;
+.nagv:hover {
+  text-decoration: overline solid black 2px;
 }
+
 .button1 {
   background-color: #171100ff;
   width: 14.4rem;
@@ -101,6 +141,10 @@ a {
 a .button1 {
   color: white;
   font-weight: 700;
+}
+.button1:hover {
+  background-color: #fff;
+  color: black;
 }
 .img1 {
   margin-top: 151px;
@@ -124,15 +168,15 @@ a .button1 {
 }
 .ps {
   font-size: var(--fs18);
-  width: 47rem;
-  height: 9rem;
 
   color: var(--font-color-2);
 }
 .ps1 {
   position: absolute;
-  left: calc(835px - 90px);
-  top: 429px;
+  left: calc(83.5rem - 9rem);
+  top: 42.9rem;
+  width: 47rem;
+  height: 9rem;
 }
 .watch {
   font-size: var(--fs18);
@@ -155,7 +199,11 @@ a .button1 {
 a .button2 {
   color: white;
 }
-.fa-solid {
+.button2:hover {
+  background-color: white;
+  color: var(--bgc1);
+}
+.fa-play {
   font-size: 1.2rem;
   color: var(--bgc1);
   background-color: white;
@@ -172,17 +220,20 @@ a .button2 {
 }
 .wvid {
   position: absolute;
-  top: 10px;
-  left: 100px;
+  top: 1rem;
+  left: 10rem;
 }
 .kho {
   display: flex;
-  width: 400px;
+  width: 40rem;
   justify-content: center;
   align-items: center;
 }
+.kho a:hover {
+  text-decoration: underline;
+}
 .osc {
-  width: 400px;
+  width: 40rem;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -196,6 +247,257 @@ a .button2 {
   margin-left: 15px;
 }
 .ps.ps2 {
+  width: 47rem;
+  height: 9rem;
   position: absolute;
   top: 100px;
+}
+.tds3 {
+  font-size: 3.8rem;
+  letter-spacing: -0.76px;
+  width: 350px;
+  height: 48px;
+}
+.ps4 {
+  width: 458px;
+  height: 60px;
+}
+.tds3,
+.ps4 {
+  margin-left: 135px;
+}
+.tds3 {
+  margin-bottom: 16px;
+}
+/* Trang 2: là chủ yếu */
+.bd-td {
+  position: absolute;
+  top: 151px;
+}
+.ksp {
+  width: 370px;
+  height: 466px;
+  background-color: rgb(237, 237, 237);
+}
+.ksp1 {
+  position: absolute;
+  left: 135px;
+  top: 320px;
+}
+.ksp2 {
+  position: absolute;
+  left: 535px;
+  top: 320px;
+}
+.ksp3 {
+  position: absolute;
+  left: 935px;
+  top: 320px;
+}
+.tdf {
+  display: flex;
+  justify-content: space-between;
+}
+.pt {
+  font-weight: 600;
+  line-height: 1.6;
+  font-size: var(--fs18);
+  width: 159px;
+  height: 30px;
+  margin-left: 22px;
+}
+.star {
+  color: #fea31bff;
+  margin-right: 22px;
+}
+.fa-star {
+  margin-right: 10px;
+}
+.ps.ps5 {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  width: 326px;
+  height: 52px;
+  margin-left: 22px;
+  margin-top: 6px;
+}
+.price {
+  width: 67px;
+  height: 30px;
+  margin-left: 22px;
+  margin-top: 22px;
+  font-weight: 600;
+  font-size: 18px;
+}
+.but1,
+.but2 {
+  position: absolute;
+  top: 388px;
+  left: 230px;
+}
+.but {
+  background-color: #ffb900ff;
+  width: 118px;
+  height: 50px;
+  border-radius: 30px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.but:hover {
+  background-color: #fff;
+  color: #ffb900ff;
+}
+.ksp:hover {
+  box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+}
+.but2 {
+  background-color: black;
+}
+.but.but2:hover {
+  background-color: #fff;
+  color: black;
+}
+.mine {
+  color: #f7f7f7ff;
+}
+.fa-ellipsis {
+  font-size: 2.5rem;
+}
+.img3 {
+  border-radius: 50%;
+  position: absolute;
+  top: 96px;
+  left: 135px;
+}
+.img3:hover {
+  box-shadow: 0px 0px 5px 4px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 4px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 4px rgba(0, 0, 0, 0.75);
+}
+.tds4 {
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  top: calc(96px + 90px);
+  left: calc(135px);
+}
+
+.ps6 {
+  width: 159px;
+  height: 26px;
+  font-size: 1.4rem;
+  color: #bfbcb2ff;
+  position: absolute;
+  top: calc(96px + 130px);
+  left: calc(135px);
+}
+.cham {
+  position: absolute;
+  top: calc(96px + 160px);
+  left: calc(135px);
+}
+.para {
+  width: 749px;
+  height: 160px;
+  color: white;
+  position: absolute;
+  top: calc(96px + 10px);
+  left: 565px;
+  font-style: italic;
+}
+.fa-quote-left {
+  color: #634700ff;
+  font-size: 2rem;
+}
+.mark {
+  position: absolute;
+  top: calc(96px - 5px);
+  left: 540px;
+}
+.img4 {
+  background: url(./img/anh4.webp) center/cover no-repeat;
+
+  width: 270px;
+  height: 404px;
+  position: absolute;
+  top: 151px;
+  left: 135px;
+  border-radius: 20px;
+}
+.img5 {
+  background: url(./img/anh5.webp) center/cover no-repeat;
+  width: 270px;
+  height: 404px;
+  position: absolute;
+  top: calc(151px - 33px);
+  left: calc(135px + 270px + 30px);
+  border-radius: 20px;
+}
+.tds5 {
+  font-size: 3.8rem;
+  line-height: 1.2;
+  letter-spacing: -0.76px;
+  width: 489px;
+  height: 96px;
+  margin-bottom: 20px;
+}
+.ps7 {
+  width: 460px;
+  height: 84px;
+  margin-bottom: 30px;
+}
+.ps8 {
+  width: 458px;
+  height: 28px;
+  margin-bottom: 30px;
+}
+.content1 {
+  position: absolute;
+  top: 180px;
+  left: calc(135px + 270px + 30px + 270px + 130px);
+}
+.img6 {
+  background: url(./img/anh5.webp) center/cover no-repeat;
+  width: 470px;
+  height: 440px;
+  border-radius: 20px;
+  position: absolute;
+  top: calc(151px + 404px + 150px);
+  left: calc(135px + 270px + 30px + 270px + 130px);
+}
+.tds6 {
+  font-size: 3.8rem;
+  line-height: 1.2;
+  letter-spacing: -0.76px;
+  width: 582px;
+  height: 144px;
+  margin-bottom: 20px;
+}
+.ps9 {
+  width: 570px;
+  height: 56px;
+  margin-bottom: 30px;
+}
+.content2 {
+  position: absolute;
+  top: calc(151px + 404px + 200px);
+  left: 135px;
+}
+.tds5:hover,
+.tds6:hover {
+  text-decoration: underline;
+}
+.img1:hover,
+.img4:hover,
+.img5:hover,
+.img6:hover {
+  box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
 }
