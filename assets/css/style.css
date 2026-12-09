@@ -306,6 +306,9 @@ a .button2 {
   height: 30px;
   margin-left: 22px;
 }
+.pt1:hover {
+  text-decoration: underline;
+}
 .star {
   color: #fea31bff;
   margin-right: 22px;
@@ -489,8 +492,8 @@ a .button2 {
   top: calc(151px + 404px + 200px);
   left: 135px;
 }
-.tds5:hover,
-.tds6:hover {
+
+.tds8:hover {
   text-decoration: underline;
 }
 .img1:hover,
@@ -500,4 +503,168 @@ a .button2 {
   box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
   -webkit-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
   -moz-box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.75);
+}
+
+.tds7 {
+  font-size: 3.8rem;
+  line-height: 1.2;
+  letter-spacing: -0.76px;
+  margin-top: 100px;
+  text-align: center;
+}
+.ps10 {
+  width: 454px;
+  height: 56px;
+  margin: auto;
+  margin-top: 20px;
+  text-align: center;
+}
+.img7 {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.bk {
+  width: 370px;
+  height: 467px;
+  background-color: #ffffffb0;
+  border-radius: 20px;
+}
+
+.fa-caret-right {
+  font-size: 1.4rem;
+}
+.ps11 {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+.hr1 {
+  margin-left: 15px;
+  width: 250px;
+}
+.tds8 {
+  width: 330px;
+  height: 56px;
+  margin-left: 15px;
+  margin-top: 15px;
+  letter-spacing: none;
+  font-weight: 600;
+}
+.but5,
+.but6 {
+  margin-left: 15px;
+  margin-top: 10px;
+}
+.but6 {
+  background-color: black;
+}
+.but6:hover {
+  background-color: #fff;
+  color: black;
+}
+.tr4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 300px;
+  position: absolute;
+}
+.bk1 {
+  position: absolute;
+  left: 135px;
+}
+.bk3 {
+  position: absolute;
+  left: calc(1440px - 135px - 370px);
+}
+.bk2 {
+  position: absolute;
+  left: calc(1440px - 135px - 370px - 30px - 370px);
+}
+.bk1:hover,
+.bk2:hover,
+.bk3:hover {
+  box-shadow: 0px 0px 5px 2px rgba(156, 151, 151, 0.75);
+  -webkit-box-shadow: 0px 0px 5px 2px rgba(156, 151, 151, 0.75);
+  -moz-box-shadow: 0px 0px 5px 2px rgba(156, 151, 151, 0.75);
+}
+.ps11:hover {
+  text-decoration: overline 2px;
+}
+/* TRANG CUỐI */
+footer {
+  width: 144rem;
+  height: 43rem;
+  background-color: #2e2100ff;
+  position: absolute;
+  top: calc((90rem * 2) + 380px + 125rem + 87.8rem);
+}
+.tdc-logo1 {
+  color: white;
+}
+.ps12 {
+  font-size: 1.4rem;
+  color: rgb(176, 176, 176);
+  margin-left: 135px;
+  margin-top: 40px;
+  width: 267px;
+  height: 78px;
+}
+.icont {
+  color: white;
+  margin-left: 125px;
+  margin-top: 20px;
+  width: 150px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 2rem;
+}
+.icont1 {
+  color: white;
+}
+.tds9 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.75;
+  color: white;
+  margin-bottom: 10px;
+}
+.nav1 {
+  margin-top: 10px;
+}
+.last2 {
+  width: 130px;
+}
+.ps13 {
+  font-size: 1.4rem;
+  color: rgb(176, 176, 176);
+  margin-bottom: 10px;
+  width: 236px;
+}
+.tds9-1 {
+  font-size: 1.4rem;
+}
+.bigc {
+  display: flex;
+  position: absolute;
+  top: 70px;
+  left: 500px;
+  width: 700px;
+  justify-content: space-between;
+}
+.ps13:hover {
+  text-decoration: underline;
+}
+.hr3 {
+  margin-top: 60px;
+  margin-left: 60px;
+  margin-right: 60px;
+  color: rgb(176, 176, 176);
+}
+.cpr {
+  font-size: 1.4rem;
+  color: rgb(176, 176, 176);
+  margin-top: 40px;
+  text-align: center;
 }
